@@ -10,6 +10,7 @@ By [Aliza Solomon](https://www.linkedin.com/in/alizas/), alizasolomondx@gmail.co
 |-------|----------------|
 | [`api-friction-walkthrough`](api-friction-walkthrough/SKILL.md) | Reads integrator-facing docs/spec, picks 1–2 real use cases, checks the docs/spec against the use cases, and lists where someone would get stuck finishing them |
 | [`user-test-plan`](user-test-plan/SKILL.md) | Writes a plan for testing anything with its real users: chooses the users and how each one behaves, writes down what should happen before anything runs, keeps the likely off-path moves from the agents playing the users, and records every step, confusion and wrong turn |
+| [`docs-reader-walkthrough`](docs-reader-walkthrough/SKILL.md) | Walks changed docs pages like a first-time reader trying to finish a real task, and lists where someone would get confused or fail to finish. Works on any kind of docs page. Built on `api-friction-walkthrough` |
 
 More skills may land here over time. Each skill lives in its own folder with a `SKILL.md`.
 
