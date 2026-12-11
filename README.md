@@ -27,7 +27,7 @@ More skills may land here over time. Each skill lives in its own folder with a `
 | `user-test-plan` | “Write a user test plan for our new onboarding flow. Our personas are in `research/personas.md`.” |
 | `chat-handover` | “Write a handover, this chat is getting long.” Then, in the new chat: “Pick up from the handover.” |
 
-The first time `chat-handover` runs, it asks where to save handover files, whether to keep them after use, which of your files to read, and when to offer itself. It saves the answers in `settings.md` next to the skill.
+The first time `chat-handover` runs, it asks where to save handover files, whether to keep them after use, which of your files to read, and when to offer itself. It saves when to offer itself in the skill's description and the other answers in `settings.md` next to the skill. In Claude Code, it can also install a hook that suggests a handover once a chat gets long.
 
 ## Install
 
