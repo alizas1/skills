@@ -1,9 +1,9 @@
 ---
-name: handover
+name: chat-handover
 description: Move work from one chat to a new chat in the middle of the work, so the new chat keeps working the same way, nothing the user still has to decide is lost, and the new chat doesn't re-read what the old one already knew. Two parts. Ending a chat writes a short handover file, saves a copy of the old chat if the setup has a way to, and gives the user one line to paste into the new chat. Starting a chat from that file reads it first and only what it points to. Use whenever the user mentions handing work over to another chat or continuing in a new chat, in any wording. Trigger for: "handover", "hand over", "write a handover", "new chat", "start a new chat", "this chat is getting long", "this one has too much context", "continue in a new chat", "continue in another chat", "pick up from the handover", "read the handover".
 ---
 
-# Handover
+# Chat Handover
 
 Last updated: 2026-12-10
 
