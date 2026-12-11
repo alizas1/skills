@@ -11,7 +11,7 @@ By [Aliza Solomon](https://www.linkedin.com/in/alizas/), alizasolomondx@gmail.co
 | [`api-friction-walkthrough`](api-friction-walkthrough/SKILL.md) | Reads integrator-facing docs/spec, picks 1–2 real use cases, checks the docs/spec against the use cases, and lists where someone would get stuck finishing them |
 | [`user-test-plan`](user-test-plan/SKILL.md) | Writes a plan for testing anything with its real users: chooses the users and how each one behaves, writes down what should happen before anything runs, keeps the likely off-path moves from the agents playing the users, and records every step, confusion and wrong turn |
 | [`docs-reader-walkthrough`](docs-reader-walkthrough/SKILL.md) | Walks changed docs pages like a first-time reader trying to finish a real task, and lists where someone would get confused or fail to finish. Works on any kind of docs page. Built on `api-friction-walkthrough` |
-| [`handover`](handover/SKILL.md) | Moves work from one chat to a new one partway through. Writes a short handover file with where the work stands, what was approved and turned down, and every open question explained so it can be answered without the old chat open. The new chat reads that file first, and only what it points to |
+| [`chat-handover`](chat-handover/SKILL.md) | Moves work from one chat to a new one partway through. Writes a short handover file with where the work stands, what was approved and turned down, and every open question explained so it can be answered without the old chat open. The new chat reads that file first, and only what it points to |
 
 More skills may land here over time. Each skill lives in its own folder with a `SKILL.md`.
 
@@ -25,9 +25,9 @@ More skills may land here over time. Each skill lives in its own folder with a `
 | `api-friction-walkthrough` | “Run an API friction walkthrough on https://developers.example.com.” |
 | `docs-reader-walkthrough` | “Run a docs reader walkthrough on the pages I changed in this branch.” |
 | `user-test-plan` | “Write a user test plan for our new onboarding flow. Our personas are in `research/personas.md`.” |
-| `handover` | “Write a handover, this chat is getting long.” Then, in the new chat: “Pick up from the handover.” |
+| `chat-handover` | “Write a handover, this chat is getting long.” Then, in the new chat: “Pick up from the handover.” |
 
-The first time `handover` runs, it asks where to save handover files, whether to keep them after use, which of your files to read, and when to offer itself. It saves the answers in `settings.md` next to the skill.
+The first time `chat-handover` runs, it asks where to save handover files, whether to keep them after use, which of your files to read, and when to offer itself. It saves the answers in `settings.md` next to the skill.
 
 ## Install
 
