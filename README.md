@@ -1,6 +1,6 @@
 # skills
 
-Public [Cursor](https://cursor.com) and [Claude](https://docs.anthropic.com/en/docs/claude-code) skills for developer experience work and testing with real users.
+Public [Cursor](https://cursor.com) and [Claude](https://docs.anthropic.com/en/docs/claude-code) skills for developer experience work and user testing.
 
 By [Aliza Solomon](https://www.linkedin.com/in/alizas/), alizasolomondx@gmail.com.
 
@@ -14,10 +14,10 @@ By [Aliza Solomon](https://www.linkedin.com/in/alizas/), alizasolomondx@gmail.co
 
 More skills may land here over time. Each skill lives in its own folder with a `SKILL.md`.
 
-## Quick start
+## Quick start for the walkthrough skills
 
 1. Copy the skill folder you want into your agent skills directory (see install below).
-2. In Cursor or Claude, ask for an **API friction walkthrough** and point at your docs URL, files, or spec.
+2. In Cursor or Claude, ask for an **API friction walkthrough**/**docs reader walkthrough** and point at your docs URL, files, or spec.
 3. The skill locks scope, states what the API lets a developer do, picks use cases, walks the path, and lists findings in chat.
 
 **Example ask:** “Run an API friction walkthrough on https://developers.example.com.”
