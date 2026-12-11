@@ -5,7 +5,7 @@ description: Move work from one chat to a new chat in the middle of the work, so
 
 # Chat Handover
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 A handover has two jobs:
 
@@ -18,14 +18,16 @@ Standing rules and memory (project instructions such as AGENTS.md or CLAUDE.md, 
 
 ## First run: ask the user how to set it up
 
-The first time this skill runs, before writing or opening a handover, ask the user these four things, one at a time, and save the answers in `settings.md` next to this file:
+The first time this skill runs, before writing or opening a handover, ask the user these four things, one at a time. Save the answers to questions 1 to 3 in `settings.md` next to this file. Save the answer to question 4 in the description at the top of this file, because until the skill starts, an agent sees only that description.
 
 1. **Where to save handover files.** For example, a `handovers/` folder in the repo.
 2. **Whether to keep or delete each handover file after use.** Keeping them leaves a record of past work. Deleting them keeps the folder clean, and the next chat can't pick up an old handover by mistake.
 3. **Which existing files to read.** Ask separately about files to read before writing a handover and files to read when opening one. For example, a project plan, a task list or a style guide.
-4. **How and when to start this skill.** Only when the user asks, or also offer it without being asked, for example when the chat is getting long. Ask for any words the user will use to ask for it.
+4. **How and when to start this skill.** Only when the user asks, or also offer it without being asked, for example when the chat is getting long. Ask for any words the user will use to ask for it. Suggest these: "handover", "hand over", "write a handover", "new chat", "start a new chat", "this chat is getting long", "this one has too much context", "continue in a new chat", "continue in another chat", "pick up from the handover", "read the handover". Then replace the "Trigger for" list in the description with the user's words.
 
-On every later run, read `settings.md` first and follow it. If the user changes an answer, update `settings.md`.
+   If the user wants it offered without being asked and uses Claude Code, offer to install `chat-size-check.py` from this folder. Once the chat passes 200,000 tokens, or whatever amount the user chooses, it shows the user a notice suggesting a handover, and again at every further 100,000. To install it, copy it to `~/.claude/hooks/` and add it to the `UserPromptSubmit` hooks in `~/.claude/settings.json`. Show the user the change to their settings file before making it. In other tools, add when to offer it to the description, for example: "Also offer a handover when the chat is getting long."
+
+On every later run, read `settings.md` first and follow it. If the user changes an answer, update `settings.md`, or the description for question 4.
 
 ## Part 1: Ending a chat (writing the handover)
 
