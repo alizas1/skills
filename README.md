@@ -1,6 +1,6 @@
 # skills
 
-Public [Cursor](https://cursor.com) and [Claude](https://docs.anthropic.com/en/docs/claude-code) skills for developer experience work and user testing.
+Public [Cursor](https://cursor.com) and [Claude](https://docs.anthropic.com/en/docs/claude-code) skills for developer experience work and user testing, and for working with AI agents in general.
 
 By [Aliza Solomon](https://www.linkedin.com/in/alizas/), alizasolomondx@gmail.com.
 
