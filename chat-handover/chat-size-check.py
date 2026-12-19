@@ -2,8 +2,8 @@
 """UserPromptSubmit: once a chat passes START tokens, show the user a notice suggesting a new chat with a handover. Shows it again at each further STEP tokens."""
 import json, os, sys
 
-START = 200_000  # set to the amount the user chooses
-STEP = 100_000
+START = 150_000  # set to the amount the user chooses
+STEP = 50_000   # set to the amount the user chooses
 
 
 def chat_size(path):
